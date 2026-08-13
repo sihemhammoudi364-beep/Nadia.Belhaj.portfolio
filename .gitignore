@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Env / secrets
+.env
+.env.local
+
+# Dependencies (ila zdti npm/node modules mora)
+node_modules/
+
+# Logs
+*.log
+
+_reference/

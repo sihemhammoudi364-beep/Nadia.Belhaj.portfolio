@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nadia Belhaj — Designing the Signal out of the Noise</title>
+<meta name="description" content="Nadia Belhaj is a multidisciplinary designer and creative director working across brand systems, motion, spatial design and interactive work.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='16' y='25' font-size='30' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fe3c01'%3E*%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Reference uses Outfit + EB Garamond italic. Both are freely available on Google Fonts, so no substitution was needed. -->
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=EB+Garamond:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ══ FIXED CORNER NAV ══ blends via mix-blend-mode:difference, so it inverts against every panel ══ -->
+<nav class="corner-nav" aria-label="Primary">
+  <a class="cn cn--tl" href="#top">nb<span class="ast">*</span></a>
+  <a class="cn cn--tr" href="#work">work</a>
+  <a class="cn cn--bl" href="#about">about</a>
+  <a class="cn cn--br" href="#lab">lab</a>
+</nav>
+
+<main id="top">
+
+  <!-- ══════════════ 1. HERO ══════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__collage" aria-hidden="true">
+      <!-- SWAP: drop the real files into /assets with these exact names -->
+      <figure class="tile tile--1" style="--ph:#1B1BE0"><img src="assets/collage-01.jpg" alt="" onerror="this.remove()"><i>poster</i></figure>
+      <figure class="tile tile--2" style="--ph:#FF6200"><img src="assets/collage-02.jpg" alt="" onerror="this.remove()"><i>ui</i></figure>
+      <figure class="tile tile--3" style="--ph:#111111"><img src="assets/collage-03.jpg" alt="" onerror="this.remove()"><i>print</i></figure>
+      <figure class="tile tile--4" style="--ph:#E0E0E0"><img src="assets/collage-04.jpg" alt="" onerror="this.remove()"><i>3d</i></figure>
+      <figure class="tile tile--5" style="--ph:#0B1DFF"><img src="assets/collage-05.jpg" alt="" onerror="this.remove()"><i>packaging</i></figure>
+    </div>
+
+    <h1 class="hero__type" data-reveal-lines>
+      <span class="hl">the noise</span>
+      <span class="hl hl--paren">
+        <span class="paren">(</span>
+        <span class="paren-media" style="--ph:#FF6200"><img src="assets/hero-object.png" alt="" onerror="this.remove()"></span>
+        <span class="paren">)</span>
+      </span>
+      <span class="hl">before the</span>
+      <span class="hl">sign<span class="ast ast--big">*</span>l</span>
+    </h1>
+  </section>
+
+
+  <!-- ══════════════ 2. INTRO ══════════════ -->
+  <section class="intro" id="about">
+    <p class="intro__copy" data-split>
+      <span class="ast">*</span> Nadia Belhaj is a multidisciplinary designer
+      <span class="chip" style="--ph:#FE3C01"><img src="assets/chip-01.jpg" alt="" onerror="this.remove()"></span>
+      and creative director
+      <span class="chip" style="--ph:#111111"><img src="assets/chip-02.jpg" alt="" onerror="this.remove()"></span>
+      who blends <em>Brand Systems, Motion, Spatial Design,</em> and <em>Interactive Work</em> into
+      <span class="chip" style="--ph:#0B1DFF"><img src="assets/chip-03.jpg" alt="" onerror="this.remove()"></span>
+      one coherent visual argument.
+      <span class="chip" style="--ph:#7FC8E8"><img src="assets/chip-04.jpg" alt="" onerror="this.remove()"></span>
+      She runs projects <em>End-to-End,</em>
+      <span class="chip" style="--ph:#E0E0E0"><img src="assets/chip-05.jpg" alt="" onerror="this.remove()"></span>
+      from the first messy sketch to the last committed pixel, keeping teams
+      <span class="chip" style="--ph:#1B1BE0"><img src="assets/chip-06.jpg" alt="" onerror="this.remove()"></span>
+      aligned while staying deep in the file, with a stubborn love for turning maybes into
+      <span class="tag-pill">v12_FINAL</span> realities.
+    </p>
+  </section>
+
+
+  <!-- ══════════════ 3. SHOWREEL ══════════════ -->
+  <section class="reel" aria-label="Showreel">
+    <div class="reel__card">
+      <div class="reel__ribbons" aria-hidden="true">
+        <div class="ribbon ribbon--l"><span>MAKE IT MOVE&nbsp; MAKE IT MOVE&nbsp; MAKE IT MOVE&nbsp; </span><span>MAKE IT MOVE&nbsp; MAKE IT MOVE&nbsp; MAKE IT MOVE&nbsp; </span></div>
+        <div class="ribbon ribbon--r"><span>MAKE IT MOVE&nbsp; MAKE IT MOVE&nbsp; MAKE IT MOVE&nbsp; </span><span>MAKE IT MOVE&nbsp; MAKE IT MOVE&nbsp; MAKE IT MOVE&nbsp; </span></div>
+      </div>
+      <!-- SWAP: assets/showreel-poster.jpg + assets/showreel.mp4 -->
+      <img class="reel__poster" src="assets/showreel-poster.jpg" alt="" onerror="this.remove()">
+      <div class="reel__blob" aria-hidden="true"><span></span><span></span><span></span></div>
+      <button class="reel__play" type="button">play</button>
+    </div>
+  </section>
+
+
+  <!-- ══════════════ 4. SELECTED WORK ══════════════ -->
+  <section class="work" id="work">
+    <div class="marquee" data-marquee aria-hidden="true">
+      <div class="marquee__track">
+        <h2 class="display">selected work<span class="ast">*</span></h2>
+        <h2 class="display">selected work<span class="ast">*</span></h2>
+        <h2 class="display">selected work<span class="ast">*</span></h2>
+      </div>
+    </div>
+    <h2 class="display display--static">selected work<span class="ast">*</span></h2>
+
+    <div class="shell">
+      <p class="note"><span class="ast">*</span>Ideas that survived the jump from the brain to the screen. Multi-disciplinary work carried from concept to completion.</p>
+
+      <ul class="rows">
+        <li class="row" data-row>
+          <a class="row__link" href="#work">
+            <div class="row__media" style="--ph:#B4E600">
+              <span class="badge">Case Study</span>
+              <img src="assets/work-01.jpg" alt="Halcyon Field for Northwind Festival" onerror="this.remove()">
+            </div>
+            <div class="row__body">
+              <div>
+                <p class="row__title">Halcyon Field</p>
+                <p class="row__client">Northwind Festival</p>
+              </div>
+              <div class="row__foot">
+                <p class="row__tags">Art Direction<br>Brand Systems<br>Environmental Design<br>2D &amp; 3D Animation<br>Wayfinding</p>
+                <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 16.5 16.5 7.5"/><path d="M8.7 7.5h7.8v7.8"/></svg></span>
+              </div>
+            </div>
+          </a>
+        </li>
+
+        <li class="row" data-row>
+          <a class="row__link" href="#work">
+            <div class="row__media" style="--ph:#111111">
+              <img src="assets/work-02.jpg" alt="Sonder Atlas for Meridian Museum" onerror="this.remove()">
+            </div>
+            <div class="row__body">
+              <div>
+                <p class="row__title">Sonder Atlas</p>
+                <p class="row__client">Meridian Museum</p>
+              </div>
+              <div class="row__foot">
+                <p class="row__tags">Experiential Design<br>Interactive UI/UX<br>Motion Design</p>
+                <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 16.5 16.5 7.5"/><path d="M8.7 7.5h7.8v7.8"/></svg></span>
+              </div>
+            </div>
+          </a>
+        </li>
+
+        <li class="row" data-row>
+          <a class="row__link" href="#work">
+            <div class="row__media" style="--ph:#FF6AD5">
+              <span class="badge">Case Study</span>
+              <img src="assets/work-03.jpg" alt="Rewiring Voltra for Voltra Energy" onerror="this.remove()">
+            </div>
+            <div class="row__body">
+              <div>
+                <p class="row__title">Rewiring Voltra</p>
+                <p class="row__client">Voltra Energy</p>
+              </div>
+              <div class="row__foot">
+                <p class="row__tags">Brand Systems<br>Art Direction<br>2D &amp; 3D Animation</p>
+                <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 16.5 16.5 7.5"/><path d="M8.7 7.5h7.8v7.8"/></svg></span>
+              </div>
+            </div>
+          </a>
+        </li>
+
+        <li class="row" data-row>
+          <a class="row__link" href="#work">
+            <div class="row__media" style="--ph:#2A2A2A">
+              <img src="assets/work-04.jpg" alt="Kestrel Editions for Kestrel Press" onerror="this.remove()">
+            </div>
+            <div class="row__body">
+              <div>
+                <p class="row__title">Kestrel Editions</p>
+                <p class="row__client">Kestrel Press</p>
+              </div>
+              <div class="row__foot">
+                <p class="row__tags">Art Direction<br>Typography<br>Print</p>
+                <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 16.5 16.5 7.5"/><path d="M8.7 7.5h7.8v7.8"/></svg></span>
+              </div>
+            </div>
+          </a>
+        </li>
+      </ul>
+
+      <div class="work__cta"><a class="pill" href="#work">view all work</a></div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════ 5. WHAT I DO (orange panel) ══════════════ -->
+  <section class="services" id="lab" data-panel="orange">
+    <div class="shell">
+      <h2 class="display display--left">what i do<span class="ast ast--blue">*</span></h2>
+      <p class="note"><span class="ast ast--blue">*</span>I work from brand strategy outward, using type, motion and interaction to make things that are not just good-looking but load-bearing — every decision carrying part of the story.</p>
+
+      <div class="services__grid">
+        <div class="services__sticky">
+          <div class="services__viewer">
+            <figure class="svc-shot is-active" style="--ph:#111111" data-shot="0"><img src="assets/service-01.jpg" alt="" onerror="this.remove()"></figure>
+            <figure class="svc-shot" style="--ph:#0B1DFF" data-shot="1"><img src="assets/service-02.jpg" alt="" onerror="this.remove()"></figure>
+            <figure class="svc-shot" style="--ph:#E0E0E0" data-shot="2"><img src="assets/service-03.jpg" alt="" onerror="this.remove()"></figure>
+          </div>
+        </div>
+
+        <div class="services__list">
+          <article class="svc" data-svc="0">
+            <h3 class="svc__title">
+              <span class="svc__line">brand <span class="paren">(</span><span class="svc__chip" style="--ph:#0B1DFF"><img src="assets/svc-chip-01.png" alt="" onerror="this.remove()"></span><span class="paren">)</span></span>
+              <span class="svc__line">systems</span>
+            </h3>
+            <div class="svc__meta">
+              <p class="svc__desc"><span class="idx">(01)</span> Identity, typography and the rules that keep a brand alive on every surface it lands on — not a logo, a language.</p>
+              <ul class="svc__index">
+                <li>(01.01) Brand Identity</li>
+                <li>(01.02) Art Direction</li>
+                <li>(01.03) Type Systems</li>
+                <li>(01.04) Editorial &amp; Print</li>
+                <li>(01.05) Guidelines &amp; Toolkits</li>
+                <li>(01.06) Naming &amp; Voice</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="svc" data-svc="1">
+            <h3 class="svc__title">
+              <span class="svc__line"><span class="paren">(</span><span class="svc__chip" style="--ph:#FE3C01"><img src="assets/svc-chip-02.png" alt="" onerror="this.remove()"></span><span class="paren">)</span> motion</span>
+              <span class="svc__line">craft</span>
+            </h3>
+            <div class="svc__meta">
+              <p class="svc__desc"><span class="idx">(02)</span> Turning static systems into things that move with intent, through a working knowledge of 3D, edit and post pipelines.</p>
+              <ul class="svc__index">
+                <li>(02.01) Motion Design</li>
+                <li>(02.02) 3D &amp; CGI</li>
+                <li>(02.03) Title Sequences</li>
+                <li>(02.04) Product Film</li>
+                <li>(02.05) Sound &amp; Edit</li>
+                <li>(02.06) Post-Production</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="svc" data-svc="2">
+            <h3 class="svc__title">
+              <span class="svc__line">lead <span class="paren">(</span><span class="svc__chip" style="--ph:#111111"><img src="assets/svc-chip-03.png" alt="" onerror="this.remove()"></span><span class="paren">)</span></span>
+              <span class="svc__line">direction</span>
+            </h3>
+            <div class="svc__meta">
+              <p class="svc__desc"><span class="idx">(03)</span> Aligning designers, writers and engineers around a single idea, then holding the line on it all the way to launch.</p>
+              <ul class="svc__index">
+                <li>(03.01) Creative Direction</li>
+                <li>(03.02) Pitch &amp; Vision</li>
+                <li>(03.03) Narrative Strategy</li>
+                <li>(03.04) Team Leadership</li>
+                <li>(03.05) Design Ops</li>
+                <li>(03.06) Dev Collaboration</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════ 6. CLIENTS (black + 3D flythrough) ══════════════ -->
+  <section class="clients" data-panel="dark">
+    <div class="clients__head">
+      <h2 class="display display--center">clients<span class="ast">*</span></h2>
+      <p class="note note--center"><span class="ast">*</span>Teams, brands and people who trusted the process.</p>
+    </div>
+
+    <div class="fly" data-fly>
+      <div class="fly__stage">
+        <a class="fly__card" href="#work" style="--ph:#1B1BE0"><img src="assets/client-01.jpg" alt="Northwind Festival" onerror="this.remove()"><span>Northwind Festival</span></a>
+        <a class="fly__card" href="#work" style="--ph:#E0E0E0"><img src="assets/client-02.jpg" alt="Meridian Museum" onerror="this.remove()"><span>Meridian Museum</span></a>
+        <a class="fly__card" href="#work" style="--ph:#FF6200"><img src="assets/client-03.jpg" alt="Voltra Energy" onerror="this.remove()"><span>Voltra Energy</span></a>
+        <a class="fly__card" href="#work" style="--ph:#2A2A2A"><img src="assets/client-04.jpg" alt="Kestrel Press" onerror="this.remove()"><span>Kestrel Press</span></a>
+        <a class="fly__card" href="#work" style="--ph:#B4E600"><img src="assets/client-05.jpg" alt="Orbit Labs" onerror="this.remove()"><span>Orbit Labs</span></a>
+        <a class="fly__card" href="#work" style="--ph:#6E4B2A"><img src="assets/client-06.jpg" alt="Ashgrove Coffee" onerror="this.remove()"><span>Ashgrove Coffee</span></a>
+      </div>
+    </div>
+
+    <div class="logos" data-marquee aria-label="Selected clients">
+      <div class="logos__track">
+        <ul><li>Northwind Festival</li><li>Meridian Museum</li><li>Voltra Energy</li><li>Kestrel Press</li><li>Palladium Studios</li><li>Orbit Labs</li><li>Ashgrove Coffee</li><li>Lumen Sports</li></ul>
+        <ul aria-hidden="true"><li>Northwind Festival</li><li>Meridian Museum</li><li>Voltra Energy</li><li>Kestrel Press</li><li>Palladium Studios</li><li>Orbit Labs</li><li>Ashgrove Coffee</li><li>Lumen Sports</li></ul>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════ 7. CONTACT ══════════════ -->
+  <section class="contact" data-panel="dark">
+    <div class="shell">
+      <p class="contact__type" data-split>
+        got a project in mind?<br>
+        let’s talk <a href="mailto:hello@nadiabelhaj.com">hello@nadiabelhaj.com</a>
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ══════════════ 8. FOOTER ══════════════ -->
+  <footer class="foot" data-panel="dark">
+    <p class="foot__mark"><span>Nadia</span><span>/2026</span></p>
+    <ul class="foot__links">
+      <li><a href="#work">instagram</a></li>
+      <li><a href="#work">linkedin</a></li>
+      <li><a href="#work">read.cv</a></li>
+      <li><a href="mailto:hello@nadiabelhaj.com">email</a></li>
+    </ul>
+  </footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
